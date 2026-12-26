@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="JavaScript/script1.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/5cd3c2f996.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <a
+      href="index.html"
+      class="fixed top-4 left-4 z-50 inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white shadow hover:bg-blue-700"
+    >
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>Home</span>
+    </a>
+    <section class="flex flex-wrap justify-center items-center p-16">
+      <div
+        class="flex flex-col borde border-blue-100 rounded-l bg-blue-50 w-[500px] h-[600px] justify-center items-center"
+      >
+        <div
+          class="border rounded-xl bg-blue-300 text-blue-500 w-28 h-9 px-4 py-1"
+        >
+          <p>Exercise 1</p>
+        </div>
+        <div class="text-2xl font-semibold mt-5">
+          <h1>Counter</h1>
+        </div>
+        <div class="text-slate-700 items-center mt-5">
+          <pre>
+Clicl + to add one. Click - to take one away. Reset
+                goes back to 0.</pre
+          >
+        </div>
+        <div
+          class="border rounded-lg border-blue-300 bg-white w-[350px] h-[200px] flex flex-col justify-center items-center mt-16"
+        >
+          <h1 id="countBtn" class="text-8xl font-bold text-center">0</h1>
+          <div class="flex gap-5 mt-8">
+            <button
+              id="minusBtn"
+              class="border rounded-lg border-blue-600 text-sm font-medium h-10 w-10"
+            >
+              -
+            </button>
+            <button
+              id="ResetBtn"
+              class="border rounded-lg border-blue-600 text-blue-600 h-10 w-20"
+            >
+              <i class="fa-solid fa-rotate-left"></i>
+              Reset
+            </button>
+            <button
+              id="addBtn"
+              class="border rounded-lg border-blue-600 text-sm font-medium h-10 w-10 text-white bg-blue-600"
+            >
+              +
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-10">
+          <button
+            id="startBtn"
+            class="inline-flex items-center gap-2 text-black text-lg font-medium px-4 py-2 rounded-full mb-4"
+          >
+            <span class="w-2 h-2 bg-yellow-700 rounded-full"></span>
+            <span id="startBtn">Start</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

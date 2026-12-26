@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="JavaScript/script4.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/5cd3c2f996.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <a
+      href="index.html"
+      class="fixed top-4 left-4 z-50 inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white shadow hover:bg-blue-700"
+    >
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>Home</span>
+    </a>
+    <section class="flex flex-wrap justify-center items-center p-16">
+      <div
+        class="flex flex-col borde border-blue-100 rounded-l bg-blue-50 w-[500px] justify-center items-center"
+      >
+        <div
+          class="border rounded-xl bg-blue-300 text-blue-500 w-28 h-9 px-4 py-1 mt-8"
+        >
+          <p>Exercise 4</p>
+        </div>
+        <div class="text-2xl font-bold mt-3">
+          <h1>Say Hello</h1>
+        </div>
+        <div class="text-slate-700 items-center mt-5">
+          <pre>
+write your name and click the button. A message
+                show under it</pre
+          >
+        </div>
+
+        <div
+          class="flex flex-col justify-center items-center gap-5 mt-20 border-2 border-blue-600 rounded-lg w-[300px] bg-white p-8"
+        >
+          <div class="">
+            <div>
+              <label>Your name</label><br />
+              <input
+                id="nameInput"
+                type="text"
+                placeholder="Type your name...."
+                class="border rounded-lg border-blue-200 text-sm font-medium h-10 w-64 bg-blue-50 mb-4 mt-2 px-4"
+              />
+            </div>
+
+            <button
+              id="sayHelloBtn"
+              class="border-2 rounded-lg text-sm font-medium h-10 w-64 text-white bg-blue-700"
+            >
+              Say Hello
+            </button>
+
+            <p
+              id="resultMsg"
+              class="border rounded-lg border-blue-200 text-slate-700 h-10 w-64 bg-white mt-4 px-4 text-l border-dashed flex items-center justify-center"
+            >
+              Your message shows here
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 mb-8">
+          <button
+            id="startBtn"
+            type="button"
+            class="inline-flex items-center gap-2 text-black text-lg font-medium px-4 py-2 rounded-full mb-4"
+          >
+            <span class="w-2 h-2 bg-yellow-700 rounded-full"></span>
+            <span>Start</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
