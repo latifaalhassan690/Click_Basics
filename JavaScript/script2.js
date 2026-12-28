@@ -39,6 +39,6 @@ togleBtn.onclick = () => {
   }
 };
 
-startBtn.onclick('click', () => {
+startBtn.onclick = () => {
     startText.textContent = 'After_clicking_Show';
-  });
+  };
